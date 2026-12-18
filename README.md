@@ -1,24 +1,26 @@
-# Ifeanyi Stefan Okafor — IT & Network Systems Portfolio
+# Ifeanyi Stefan Okafor — IT Portfolio
 
-A fast, responsive, accessible personal portfolio built with plain HTML, CSS, and JavaScript. No frameworks, build tools, monthly subscriptions, or hosting fees are required.
+A minimal, responsive portfolio built with plain HTML and CSS and hosted on GitHub Pages.
 
-## What's inside
+## Files
 
-- `index.html` — all portfolio content and metadata
-- `styles.css` — full responsive design with dark/light modes
-- `script.js` — navigation, live demo interactions, project filters, theme preferences, and email copying
-- `assets/favicon.svg` — custom brand icon
-- `assets/Ifeanyi_Stefan_Okafor_Resume_2026-11-18.pdf` — resume download
-- `.nojekyll` — GitHub Pages compatibility
+- `index.html` — portfolio content and metadata
+- `styles.css` — layout and responsive styling
+- `assets/` — site assets
 
+## Projects
 
-## Features
+The portfolio links to four repositories:
 
-- Responsive design across mobile, tablet and desktop
-- Accessible keyboard navigation and reduced-motion support
-- Light and dark theme saved in localStorage
-- Interactive conceptual network diagram
-- Security / automation project filters
-- No external API keys, paid libraries, accounts, or tracking scripts
+- Gaming Infrastructure & Security Operations Lab
+- Cybersecurity Analysis Tool
+- RHEL Automated Intrusion Blocker
+- Automated Market Data Pipeline
 
-Built as a portable static site for easy hosting and editing.
+The gaming operations lab is a local simulation. The cybersecurity analysis tool checks localhost and sample authentication logs; it is not a full vulnerability scanner.
+
+## Development
+
+No framework, build step, package manager or external font dependency is required. Open `index.html` locally to preview the site.
+
+GitHub Pages serves the static files directly.
