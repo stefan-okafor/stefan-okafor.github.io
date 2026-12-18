@@ -6,7 +6,7 @@ A minimal, responsive portfolio built with plain HTML and CSS and hosted on GitH
 
 - `index.html` — portfolio content and metadata
 - `styles.css` — layout and responsive styling
-- `assets/` — site assets
+- `assets/` — site assets, including the current résumé PDF
 
 ## Projects
 
